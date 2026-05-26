@@ -13,11 +13,7 @@ from openpyxl import Workbook, load_workbook
 BASE_DIR = Path(__file__).resolve().parent
 DEFAULT_EXCEL_PATH = BASE_DIR / "KBN_Guestbook.xlsx"
 EXCEL_PATH = Path(os.environ.get("KBN_GUESTBOOK_XLSX", DEFAULT_EXCEL_PATH)).expanduser()
-DEFAULT_GOOGLE_SHEET_WEBHOOK = (
-    "https://script.google.com/macros/s/"
-    "AKfycbxx7A9PfJcrISLFp4uE3EkqXnDh3qdHlCobkDfgFUySrVjkm-qqi0_eFWmmY2OA_Fz1HA/exec"
-)
-GOOGLE_SHEET_WEBHOOK = os.environ.get("KBN_GOOGLE_SHEET_WEBHOOK", DEFAULT_GOOGLE_SHEET_WEBHOOK).strip()
+GOOGLE_SHEET_WEBHOOK = os.environ.get("KBN_GOOGLE_SHEET_WEBHOOK", "").strip()
 SHEET_NAME = "Guestbook"
 HEADERS = [
     "Timestamp",

@@ -30,5 +30,5 @@ Current guestbook columns:
 Current connected Web App URL:
 
 ```text
-https://script.google.com/macros/s/AKfycbxx7A9PfJcrISLFp4uE3EkqXnDh3qdHlCobkDfgFUySrVjkm-qqi0_eFWmmY2OA_Fz1HA/exec
+Set this privately as KBN_GOOGLE_SHEET_WEBHOOK in your hosting provider.
 ```

@@ -13,7 +13,7 @@ This site needs a small Python server because the check-in form posts to `/api/c
    - Start command: `python server.py`
 5. Add this environment variable:
    - `KBN_GOOGLE_SHEET_WEBHOOK`
-   - Value: your Google Apps Script Web App URL
+   - Value: your Google Apps Script Web App URL. Keep this private.
 6. Deploy.
 
 The app will serve the check-in page and save each submission to Google Sheet.

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Korean Business Network Guest Check-In</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero">
+        <nav class="nav" aria-label="Main navigation">
+          <a class="brand" href="#" aria-label="Korean Business Network home">
+            <img src="./KBN_Logo.png" alt="Korean Business Network" />
+          </a>
+          <div class="nav-status">
+            <span class="status-dot"></span>
+            <span>AI receptionist is ready</span>
+          </div>
+        </nav>
+
+        <div class="hero-grid">
+          <section class="welcome-panel" aria-labelledby="welcomeTitle">
+            <p class="eyebrow">Guest Registration</p>
+            <h1 id="welcomeTitle">Welcome to Korean Business Network.</h1>
+            <p class="lead">
+              Please complete the guest book. Our AI receptionist will greet you
+              by voice and guide you through a quick check-in.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-button" href="#guestbook" id="startVoice">Start voice greeting</a>
+              <a class="secondary-button" href="#guestbook">Fill out guest book</a>
+            </div>
+            <div class="info-strip" aria-label="Check-in details">
+              <span>Fast check-in</span>
+              <span>Voice greeting</span>
+              <span>Visitor record</span>
+            </div>
+          </section>
+
+          <section class="checkin-card" id="guestbook" aria-label="KBN guest book">
+            <div class="device-top">
+              <span class="status-dot"></span>
+              <span id="statusText">Waiting for guest information</span>
+            </div>
+
+            <div class="avatar-stage" aria-hidden="true">
+              <div class="voice-rings">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="avatar" id="avatar">
+                <div class="face-glow"></div>
+                <div class="head">
+                  <div class="logo-petal petal-left"></div>
+                  <div class="logo-petal petal-right-top"></div>
+                  <div class="logo-petal petal-right-bottom"></div>
+                  <div class="brow brow-left"></div>
+                  <div class="brow brow-right"></div>
+                  <div class="eye eye-left"></div>
+                  <div class="eye eye-right"></div>
+                  <div class="cheek cheek-left"></div>
+                  <div class="cheek cheek-right"></div>
+                  <div class="mouth"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="speech-card" aria-live="polite">
+              <span class="caption">AI Receptionist</span>
+              <p id="speechText">
+                Welcome to Korean Business Network. Please complete the guest book.
+              </p>
+            </div>
+
+            <form class="checkin-form" id="checkinForm">
+              <label>
+                Full name
+                <input id="nameInput" type="text" autocomplete="name" placeholder="Jane Kim" required />
+              </label>
+              <label>
+                Email address
+                <input id="emailInput" type="email" autocomplete="email" placeholder="jane@example.com" required />
+              </label>
+              <label>
+                Phone number
+                <input id="phoneInput" type="tel" autocomplete="tel" placeholder="(123) 456-7890" required />
+              </label>
+              <label>
+                Occupation
+                <select id="occupationInput" required>
+                  <option>Student</option>
+                  <option>Employee</option>
+                  <option>Business Owner</option>
+                  <option>Startup</option>
+                </select>
+              </label>
+              <label>
+                Workplace, business, or school name
+                <input
+                  id="affiliationInput"
+                  type="text"
+                  autocomplete="organization"
+                  placeholder="Company, business, or school"
+                  required
+                />
+              </label>
+              <label>
+                What would you like to find at KBN?
+                <select id="connectionInput">
+                  <option>Business partners</option>
+                  <option>Mentors</option>
+                  <option>Investors</option>
+                  <option>Customers</option>
+                  <option>Career opportunities</option>
+                  <option>Community events</option>
+                </select>
+              </label>
+              <label class="checkbox-field">
+                <input id="newsConsentInput" type="checkbox" />
+                <span>I agree to receive KBN marketing emails and news updates.</span>
+              </label>
+              <button type="submit">Complete check-in</button>
+            </form>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

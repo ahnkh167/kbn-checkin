@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+KBN_Guestbook.xlsx
+preview.png
+kbn_tts_sample_jenny.mp3
+kbn_tts_sample_emma.mp3
+tts_ava_manifest.json
